@@ -99,7 +99,6 @@
       <url>https://my.maven.repo/repository/maven-snapshots/</url>
     </snapshotRepository>
   </distributionManagement>
-
   <reporting>
     <plugins>
       <plugin>
