@@ -26,6 +26,8 @@
         <input type="submit" value="Submit Application">
     </form>
 
+    
+
     <%-- JSP code to handle the submitted data --%>
     <%
         String name = request.getParameter("name");
@@ -48,3 +50,4 @@
     %>
 </body>
 </html>
+
