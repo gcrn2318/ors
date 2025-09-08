@@ -79,7 +79,6 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>2.22.2</version> <!-- stable version -->
       </plugin>
-
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-site-plugin</artifactId>
